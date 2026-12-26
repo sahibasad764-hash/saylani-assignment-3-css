@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Assignment 1</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Lectures</a>
+        <a href="#">Assignments</a>
+        <a href="#">Final Project</a>
+    </nav>
+
+    <div class="container">
+
+        
+        <header>
+            <h1>CSS Assignment 1: Static Web: HTML/CSS</h1>
+            <p>Due Sunday, December 27th, 2026</p>
+        </header>
+
+        <!-- INTRODUCTION -->
+        <h2>Introduction</h2>
+
+        <p>
+            This is a multi-part assignment with the objective
+            of making you comfortable working with HTML and CSS.
+            By the end of this assignment, you will have styled
+            some rectangular blocks and created a simple
+            version of a static web page.
+        </p>
+
+        <p>
+            If this assignment seems overwhelming to you,
+            please come see a TA.
+        </p>
+
+        <p>
+            Note: Only CSS and HTML will be used for this assignment.
+        </p>
+
+        <b>If you can, Start Early!</b>
+
+      
+        <h2>Part One</h2>
+
+        <h3>Specifications</h3>
+
+        <p>
+            Now that you understand some of the basics of HTML
+            and CSS, let's take a look at how to align HTML elements.
+            There are multiple ways to align HTML elements.
+        </p>
+
+        <p>
+            Refer to this great webpage on how to use flexboxes:
+            <a href="#">CSS Flexbox Guide</a>.
+        </p>
+
+        <p>
+            Also feel free to use online resources such as
+            Stack Overflow, MDN, W3 and Google for reference.
+        </p>
+
+        <p>
+            When you open the provided HTML file, it should look like this:
+        </p>
+
+        <!-- FIRST RECTANGLE EXAMPLE -->
+        <h4>Assignment 1</h4>
+        <b>Provided Examples</b>
+
+        <p class="label">Row 1</p>
+
+        <div class="row">
+            <div class="red width-50"></div>
+            <div class="blue width-50"></div>
+        </div>
+
+        <p class="label">Row 2</p>
+
+        <div class="row">
+            <div class="green width-96"></div>
+            <div class="blue width-4"></div>
+        </div>
+
+        <b>Student TODOs</b>
+
+        <p class="label">Row 3</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 4</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 5</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 6</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 7</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 8</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <p class="label">Row 9</p>
+        <div class="row">
+            <div class="green width-100"></div>
+        </div>
+
+        <hr>
+
+
+        <p>
+            As you can see, there are 9 rectangles. The styling
+            and makeup of the first two rectangles are already
+            built for you. Your task is to apply styling and add
+            div elements inside of the next 7 green rectangular
+            blocks to create a webpage that looks like this:
+        </p>
+
+        <h4>Assignment 1</h4>
+        <b>Provided Examples</b>
+
+        <p class="label">Row 1</p>
+        <div class="row">
+            <div class="red width-50"></div>
+            <div class="blue width-50"></div>
+        </div>
+
+        <p class="label">Row 2</p>
+        <div class="row">
+            <div class="green width-96"></div>
+            <div class="blue width-4"></div>
+        </div>
+
+        <b>Student TODOs</b>
+
+        <p class="label">Row 3</p>
+        <div class="row">
+            <div class="red width-5"></div>
+            <div class="green width-91"></div>
+            <div class="blue width-4"></div>
+        </div>
+
+        <p class="label">Row 4</p>
+        <div class="row">
+            <div class="red width-96"></div>
+            <div class="blue width-4"></div>
+        </div>
+
+        <p class="label">Row 5</p>
+        <div class="row center-box">
+            <div class="green width-100"></div>
+            <div class="red square"></div>
+        </div>
+
+        <p class="label">Row 6</p>
+        <div class="row">
+            <div class="red width-48"></div>
+            <div class="blue width-4"></div>
+            <div class="green width-48"></div>
+        </div>
+
+        <p class="label">Row 7</p>
+        <div class="row">
+            <div class="red width-5"></div>
+            <div class="blue width-95"></div>
+        </div>
+
+        <p class="label">Row 8</p>
+        <div class="row striped"></div>
+
+        <p class="label">Row 9</p>
+        <div class="row striped-two"></div>
+
+        <hr>
+
+    
+        <p>
+            Note that these rectangular blocks should be responsive.
+            Here is what they look like when the window is thinner:
+        </p>
+
+        <div class="small-container">
+
+            <h4>Assignment 1</h4>
+            <b>Provided Examples</b>
+
+            <p class="label">Row 1</p>
+            <div class="row">
+                <div class="red width-50"></div>
+                <div class="blue width-50"></div>
+            </div>
+
+            <p class="label">Row 2</p>
+            <div class="row">
+                <div class="green width-96"></div>
+                <div class="blue width-4"></div>
+            </div>
+
+            <b>Student TODOs</b>
+
+            <p class="label">Row 3</p>
+            <div class="row">
+                <div class="red width-5"></div>
+                <div class="green width-91"></div>
+                <div class="blue width-4"></div>
+            </div>
+
+            <p class="label">Row 4</p>
+            <div class="row">
+                <div class="red width-96"></div>
+                <div class="blue width-4"></div>
+            </div>
+
+            <p class="label">Row 5</p>
+            <div class="row center-box">
+                <div class="green width-100"></div>
+                <div class="red square"></div>
+            </div>
+
+            <p class="label">Row 6</p>
+            <div class="row">
+                <div class="red width-48"></div>
+                <div class="blue width-4"></div>
+                <div class="green width-48"></div>
+            </div>
+
+            <p class="label">Row 7</p>
+            <div class="row">
+                <div class="red width-5"></div>
+                <div class="blue width-95"></div>
+            </div>
+
+            <p class="label">Row 8</p>
+            <div class="row striped"></div>
+
+            <p class="label">Row 9</p>
+            <div class="row striped-two"></div>
+
+        </div>
+
+     
+        <h2>General Notes</h2>
+
+        <p>
+            As a reminder, it's a good idea to run your HTML
+            and CSS syntax through validators.
+        </p>
+
+    
+
+        <h2>Troubleshooting</h2>
+
+        <p>
+            There are hundreds of HTML and CSS tags,
+            properties, and values. You do not need to learn
+            each one by heart.
+        </p>
+
+        <p>
+            If you're having problems, there are many guides
+            on HTML and CSS online.
+        </p>
+
+        <p>
+            As always, if you are stuck on a particular part,
+            you can ask questions and consult your teacher.
+        </p>
+
+    </div>
+
+
+
+    <footer>
+        © 2026 | Muhammad Usman Ahmad
+        <br>
+        CSS Assignment 1
+    </footer>
+
+</body>
+</html>

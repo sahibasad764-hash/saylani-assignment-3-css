@@ -1,0 +1,227 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf9f5;
+    color: #333;
+    font-size: 13px;
+}
+
+
+
+.container {
+    width: 70%;
+    max-width: 950px;
+    margin: auto;
+}
+
+
+nav {
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 15px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+
+
+header {
+    text-align: center;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+header p {
+    font-size: 11px;
+    color: gray;
+}
+
+
+
+h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 25px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+h4 {
+    font-size: 14px;
+}
+
+
+p {
+    line-height: 1.6;
+}
+
+.label {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+
+
+.row {
+    display: flex;
+    width: 100%;
+    height: 25px;
+    margin-bottom: 12px;
+}
+
+
+
+.red {
+    background-color: red;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: green;
+}
+
+.orange {
+    background-color: orange;
+}
+
+
+
+.width-4 {
+    width: 4%;
+}
+
+.width-5 {
+    width: 5%;
+}
+
+.width-48 {
+    width: 48%;
+}
+
+.width-50 {
+    width: 50%;
+}
+
+.width-91 {
+    width: 91%;
+}
+
+.width-95 {
+    width: 95%;
+}
+
+.width-96 {
+    width: 96%;
+}
+
+.width-100 {
+    width: 100%;
+}
+
+
+
+.center-box {
+    position: relative;
+}
+
+.square {
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    left: 50%;
+    top: 3px;
+    transform: translateX(-50%);
+}
+
+
+
+.striped {
+    background: repeating-linear-gradient(
+        to right,
+        orange 0px,
+        orange 110px,
+        green 110px,
+        green 125px
+    );
+}
+
+.striped-two {
+    background: repeating-linear-gradient(
+        to right,
+        orange 0px,
+        orange 85px,
+        green 85px,
+        green 95px
+    );
+}
+
+.small-container {
+    width: 32%;
+    max-width: 350px;
+}
+
+
+footer {
+    background-color: #596477;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .small-container {
+        width: 65%;
+    }
+
+}
